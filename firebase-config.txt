@@ -1,0 +1,17 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyBnht4kXEKIt_TF5kYHNeCoMsi0SRiaG2c",
+  authDomain: "munib-chat-5ed85.firebaseapp.com",
+  projectId: "munib-chat-5ed85",
+  storageBucket: "munib-chat-5ed85.firebasestorage.app",
+  messagingSenderId: "354963770883",
+  appId: "1:354963770883:web:a26a85a18d11442cd28836"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
